@@ -92,7 +92,11 @@ R""(
 (allow file* (literal "/dev/dtracehelper"))
 
 ; Allow access to zoneinfo since libSystem needs it.
-(allow file-read* (subpath "/usr/share/zoneinfo"))
+(allow file-read*
+       (subpath "/usr/share/zoneinfo")
+       (subpath "/private/var/db/timezone"))
+
+(allow file-read* (subpath "/usr/share/icu"))
 
 (allow file-read* (subpath "/usr/share/locale"))
 
