@@ -98,6 +98,10 @@ R""(
 
 (allow file-read* (subpath "/usr/share/icu"))
 
+(allow file-read*
+       (literal "/private/etc/protocols")
+       (literal "/private/etc/services"))
+
 (allow file-read* (subpath "/usr/share/locale"))
 
 ; This is mostly to get more specific log messages when builds try to
